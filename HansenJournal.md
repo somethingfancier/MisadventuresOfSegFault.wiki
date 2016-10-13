@@ -1,7 +1,5 @@
 # Stephen's Journal (Misadventures of SegFault)
 
-## Stephen's Journal
-
 
 ###Date | Tasks Accomplished | Time Spent (hours)  
 ***       
