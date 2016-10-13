@@ -1,1 +1,1 @@
-RIP Harmabe
+Week 1: Insert RIP Harmabe
