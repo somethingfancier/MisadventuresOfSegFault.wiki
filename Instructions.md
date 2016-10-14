@@ -1,6 +1,9 @@
 Left to SegFault
+
 Right to CoreDump
+
 Up to "Hello World"
+
 Down to Error // //093 In file included from /usr/include/c++/4.6/algorithm:63:0,
                  from error_code.cpp:2:
 /usr/include/c++/4.6/bits/stl_algo.h: In function ‘_RandomAccessIterator std::__find(_RandomAccessIterator, _RandomAccessIterator, const _Tp&, std::random_access_iterator_tag) [with _RandomAccessIterator = __gnu_cxx::__normal_iterator*, std::vector > >, _Tp = int]’:
