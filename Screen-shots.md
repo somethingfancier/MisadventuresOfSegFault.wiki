@@ -1,5 +1,5 @@
-<screenshots>
+$Screenshots$
 
-<ReallyCoolImage>
+@ReallyCoolImage@
 
-<SegFaultImage>
+!SegFaultImage!
