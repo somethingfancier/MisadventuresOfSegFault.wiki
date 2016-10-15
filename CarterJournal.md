@@ -3,9 +3,9 @@
 
 ###Date | Tasks Accomplished | Time Spent (hours)  
 ***       
-March 5 2012
+October 13, 2016
 
-First team meeting. Brainstormed ideas and eventually settled on concept of Pyramid Escape. Discussed a lot of features and nailed down a detailed vision for the game. 
+Met as a group, finished the program specs, and settled on a top down 2D action adventure game called the Misadventures of SegFault.
 
-2 hours
+1 hour
 ***
