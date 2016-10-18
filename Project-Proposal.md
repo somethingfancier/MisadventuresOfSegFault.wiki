@@ -34,21 +34,23 @@ C Level
 
 * Help Screen
 
-* Small World Map
+* Small World Map/Playing Area
 
 * Nonmoving enemies
 
 * Scoring
 
+* High Score Persistence/Display
+
 * Short Range Attacking
 
 * Cheat Mode (Player Invincibility)
 
+* Time-based Combat
+
 B Level
 
 * Long Range Attacking
-
-* Player Usable Items
 
 * Moving enemies
 
@@ -58,13 +60,13 @@ B Level
 
 A Level
 
-* Large World Map
+* Expanded World Map/Playing Area
 
 * Save/Reload Capabilities
 
 * More Difficult Puzzles
 
-* More Items
+* Player Usable Items
 
 Bonus
 
