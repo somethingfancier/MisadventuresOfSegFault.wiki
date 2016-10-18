@@ -56,19 +56,15 @@ B Level
 
 * Animation
 
-* Simple Puzzles
-
 A Level
 
-* Expanded World Map/Playing Area
-
 * Save/Reload Capabilities
-
-* More Difficult Puzzles
 
 * Player Usable Items
 
 Bonus
+
+* Expanded World Map/Playing Area
 
 * Bosses
 
@@ -77,3 +73,5 @@ Bonus
 * Intro Video
 
 * End Scene Video
+
+* Puzzles
