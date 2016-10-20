@@ -13,5 +13,5 @@ October 19, 2016
 
 I setup the program and created the title screen.  I also setup the start button to create a new window which allows the user to move around a rectangle.
 
-3 hour
+3 hours
 ***
