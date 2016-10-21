@@ -9,3 +9,10 @@ Met as a group, finished the program specs, and settled on a top down 2D action 
 
 1 hour
 ***
+October 20, 2016
+
+Designed the program model and then used draw.io to show the model. 
+
+3 hours
+
+*** 
