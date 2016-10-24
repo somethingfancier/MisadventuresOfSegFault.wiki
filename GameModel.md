@@ -96,11 +96,10 @@ A child class inheriting from the WorldCharacter class, this class represents an
 
 ####Instance Variables:
 * lives: int – contains the amount of lives the user has remaining before endgame
-* item: *WorldItem – contains the current equipped player item
+* equippedItem: *WorldItem – contains the current equipped player item
 * items: vector<*WorldItems> -- contains all of the player’s collected items
 
 ####Methods:
-* Move(): void – moves the player in a set direction based on key input
 * LongAttack(int, int): void – allows the player to attack up to a distance (int, int)
 * Speak(): string – Allows the player to interact with the environment through text
 
@@ -112,13 +111,13 @@ A child class inheriting from the WorldCharacter class, this class contains enem
 * property: string – a textual status of a enemy such as being on fire, frozen, poisoned etc
 
 ####Methods:
-* Move(): void – moves the enemy in a set direction (towards player if within range)
+* none
 
 ###WorldNPC
 A child class inheriting from the WorldCharacter class, this class represents an in game character that can hold a collection of items and speak with an in game player.
 
 ####Instance Variables:
-* item: *WorldItem – an item the NPC may carry and award the player
+* giveableItem: *WorldItem – an item the NPC may carry and award the player
 * advice: string – a bit of advice for the player communicated through text using the Speak method
 
 ####Methods:
