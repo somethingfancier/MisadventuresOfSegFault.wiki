@@ -1,3 +1,20 @@
+Project CoP (10/26): 
+
+* yo
+* yo
+
+Project Alpha (10/31):
+
+Friday (11/4):
+
+Project Beta (11/7):
+
+Friday (11/11):
+
+Project Release (11/14):
+
+
+
 Week 1: Insert RIP Harmabe
 
 Week 2: Add first SegFault
