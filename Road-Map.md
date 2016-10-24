@@ -1,4 +1,4 @@
-**Due by**
+**Due by...**
 
 Project CoP (10/26): 
 
