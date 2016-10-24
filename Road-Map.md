@@ -2,36 +2,41 @@
 
 Project CoP (10/26): 
 
-* Method to create worlds
-* Title Screen
-* One World
-* Non-moving enemies
-* Display (Score, Lives, Health)
-* Short-Ranged Attacking
-* Time-Based Combat
+* Method to create worlds (Nathan/Andrew)
+* Title Screen (Stephen)
+* One World (Andrew)
+* Non-moving enemies (Nathan/Stephen)
+* Display (Score, Lives, Health) (Nathan)
+* Short-Ranged Attacking (Stephen)
+* Time-Based Combat (Andrew)
 
 Project Alpha (10/31):
 
-* NULL
+* Scoring and Highscore (Nathan/Andrew)
+* Help Screen (Stephen)
+* Cheat Mode (Nathan)
+* More Worlds (Andrew/Stephen)
 
 Friday (11/4):
 
+* Long-Range Attacking (Stephen)
+* Moving Enemies (Andrew)
+* Player-Usable Items (Nathan)
+
 Project Beta (11/7):
+
+* More World Maps (Stephen/Andrew)
+* Save/Reload (Nathan)
+* Animation (Stephen/Andrew)
 
 Friday (11/11):
 
+* More World Maps (Stephen/Andrew)
+* Bosses (Stephen)
+* NPCs (Nathan)
+* Puzzles (Andrew)
+
 Project Release (11/14):
 
-
-
-Week 1: Insert RIP Harmabe
-
-Week 2: Add first SegFault
-
-Week 3: Start implement all the segmentation faults
-
-Week 4: Try to determine the first CoreDump
-
-Week 5: Finish CoreDumping
-
-Week 6: Kill Stephen
+* Intro Video
+* Ending Video
