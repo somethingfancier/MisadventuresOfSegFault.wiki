@@ -1,9 +1,16 @@
 Project CoP (10/26): 
 
-* yo
-* yo
+* Method to create worlds
+* Title Screen
+* One World
+* Non-moving enemies
+* Display (Score, Lives, Health)
+* Short-Ranged Attacking
+* Time-Based Combat
 
 Project Alpha (10/31):
+
+* NULL
 
 Friday (11/4):
 
