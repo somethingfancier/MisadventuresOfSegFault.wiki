@@ -37,3 +37,8 @@ Implemented the rest of the data model by adding accessors, mutators, and constr
 4 hours
 
 ***
+October 27, 2016
+
+Added unit tests
+
+1 Hour
