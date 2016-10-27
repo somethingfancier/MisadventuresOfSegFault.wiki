@@ -15,3 +15,14 @@ I setup the program and created the title screen.  I also setup the start button
 
 3 hours
 ***
+October 21, 2016
+
+Worked on the rest of the design with the group.
+
+1 hours
+***
+October 26, 2016
+
+Created the GUI and the model view of the program. Finished this for the Proof of Concept.
+
+3 hours
