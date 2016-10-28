@@ -26,3 +26,18 @@ October 26, 2016
 Created the GUI and the model view of the program. Finished this for the Proof of Concept.
 
 3 hours
+***
+October 27, 2016
+
+Majorly updated the player move system and added a placeholder sprite.
+
+2 hours
+***
+October 26, 2016
+
+Started working on animating the player.
+
+1 hour
+
+***
+Total: 10 hours
