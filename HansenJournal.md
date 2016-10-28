@@ -33,7 +33,7 @@ Majorly updated the player move system and added a placeholder sprite.
 
 2 hours
 ***
-October 26, 2016
+October 28, 2016
 
 Started working on animating the player.
 
