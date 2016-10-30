@@ -13,7 +13,7 @@ Project CoP (10/26):
 Project Alpha (10/31):
 
 * Scoring and Highscore (Nathan/Andrew)
-* Help Screen (Stephen)
+* Instruction Screen (Stephen)
 * Cheat Mode (Nathan)
 * More Worlds (Andrew/Stephen)
 
@@ -28,15 +28,13 @@ Project Beta (11/7):
 * More World Maps (Stephen/Andrew)
 * Save/Reload (Nathan)
 * Animation (Stephen/Andrew)
+* NPCs (Stephen/Nathan)
+* Boss (?)
 
 Friday (11/11):
 
-* More World Maps (Stephen/Andrew)
-* Bosses (Stephen)
-* NPCs (Nathan)
-* Puzzles (Andrew)
+* Fix Bugs
 
-Project Release (11/14):
 
-* Intro Video
-* Ending Video
+
+
