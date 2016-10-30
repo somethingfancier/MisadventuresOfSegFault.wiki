@@ -6,22 +6,24 @@ Project CoP (10/26):
 * Title Screen (Stephen)
 * One World (Andrew)
 * Non-moving enemies (Nathan/Stephen)
-* Display (Score, Lives, Health) (Nathan)
 * Short-Ranged Attacking (Stephen)
 * Time-Based Combat (Andrew)
 
 Project Alpha (10/31):
 
-* Scoring and Highscore (Nathan/Andrew)
+* Display (Score, Lives, Health) (Nathan/Stephen)
+* Scoring (Nathan/Andrew)
 * Instruction Screen (Stephen)
-* Cheat Mode (Nathan)
 * More Worlds (Andrew/Stephen)
+* Graphics (Andrew)
 
 Friday (11/4):
 
+* Highscore (Stephen/Andrew)
 * Long-Range Attacking (Stephen)
 * Moving Enemies (Andrew)
-* Player-Usable Items (Nathan)
+* Player-Usable Items (Nathan/Andrew)
+* Cheat Mode (Nathan)
 
 Project Beta (11/7):
 
