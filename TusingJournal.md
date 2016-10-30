@@ -1,7 +1,7 @@
 # Nathan's Journal (Misadventures of SegFault)
 
 
-###Date | Tasks Accomplished | Time Spent (hours)  
+###Date | Tasks Accomplished | Time Spent (16 hours)  
 ***       
 October 13, 2016
 
@@ -42,3 +42,12 @@ October 27, 2016
 Added unit tests
 
 1 Hour
+
+***
+October 29, 2016
+
+Explained the data model to teammates, linked the data model to the GUI classes such as player and enemy by adding pointers to the data model classes in these GUI classes and having the GUI class update the WorldPlayer's position based on his movements, added distance computing methods to the world object class, and added incrementer and decrementer methods to the worldObject class as well. 
+
+5 hours
+
+***
