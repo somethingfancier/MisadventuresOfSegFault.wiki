@@ -40,4 +40,18 @@ Started working on animating the player.
 1 hour
 
 ***
-Total: 10 hours
+October 29, 2016
+
+Made some graphical items for the game.
+
+1 hour
+
+***
+October 30, 2016
+
+Rewrote the title screen, added the instructions, and updated the graphics.  Rewrote the player movement to accommodate for animation. Implemented character graphics and animation (including sword swinging).  I put in the map background and created the boundaries on the world map.  I also wrote code that stopped the player from going past a boundary while being able to go through enemies.
+
+7 hour
+
+***
+Total: 18 hours
