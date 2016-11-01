@@ -4,24 +4,25 @@ Project CoP (10/26):
 
 * Method to create worlds (Nathan/Andrew)
 * Title Screen (Stephen)
-* One World (Andrew)
+* One World (Andrew/Stephen)
 * Non-moving enemies (Nathan/Stephen)
-* Short-Ranged Attacking (Stephen)
-* Time-Based Combat (Andrew)
+* Short-Ranged Attacking (Stephen/Nathan)
+* Time-Based Combat (Andrew/Stephen/Nathan)
 
 Project Alpha (10/31):
 
-* Display (Score, Lives, Health) (Nathan/Stephen)
+* Score Display (Andrew/Nathan)
+* Moving Enemies (Nathan)
 * Scoring (Nathan/Andrew)
 * Instruction Screen (Stephen)
-* More Worlds (Andrew/Stephen)
-* Graphics (Andrew)
+* More Worlds (Andrew)
+* Graphics (Andrew/Stephen)
+* Player Animation (Andrew/Stephen)
 
 Friday (11/4):
-
+* Player Lives, Health Functionality/Display
 * Highscore (Stephen/Andrew)
 * Long-Range Attacking (Stephen)
-* Moving Enemies (Andrew)
 * Player-Usable Items (Nathan/Andrew)
 * Cheat Mode (Nathan)
 
@@ -29,7 +30,7 @@ Project Beta (11/7):
 
 * More World Maps (Stephen/Andrew)
 * Save/Reload (Nathan)
-* Animation (Stephen/Andrew)
+* Enemy Animation/Additional Character Animation (Stephen/Andrew)
 * NPCs (Stephen/Nathan)
 * Boss (?)
 
