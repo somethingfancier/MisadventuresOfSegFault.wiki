@@ -2,7 +2,7 @@
 
 Project CoP (10/26): 
 
-* Method to create worlds (Nathan/Andrew)
+* Method to create worlds (Nathan/Andrew/Stephen)
 * Title Screen (Stephen)
 * One World (Andrew/Stephen)
 * Non-moving enemies (Nathan/Stephen)
