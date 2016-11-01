@@ -20,6 +20,8 @@ Project Alpha (10/31):
 * Player Animation (Andrew/Stephen)
 
 Friday (11/4):
+
+* Pause Menu (Stephen)
 * Player Lives, Health Functionality/Display
 * Highscore (Stephen/Andrew)
 * Long-Range Attacking (Stephen)
