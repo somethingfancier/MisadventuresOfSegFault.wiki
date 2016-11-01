@@ -54,4 +54,11 @@ Rewrote the title screen, added the instructions, and updated the graphics.  Rew
 7 hour
 
 ***
-Total: 18 hours
+October 31, 2016
+
+Fixed some player animation bugs.  Setup the code to allow travel between worlds.  Fixed the bug where the player would not move in a new world.  Cleaned up some of the project and worked on project alpha documentation.
+
+4 hour
+
+***
+Total: 22 hours
