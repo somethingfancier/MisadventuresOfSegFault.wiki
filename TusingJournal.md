@@ -1,7 +1,7 @@
 # Nathan's Journal (Misadventures of SegFault)
 
 
-###Date | Tasks Accomplished | Time Spent (16 hours)  
+###Date | Tasks Accomplished | Time Spent (25 hours)  
 ***       
 October 13, 2016
 
@@ -50,4 +50,17 @@ Explained the data model to teammates, linked the data model to the GUI classes 
 
 5 hours
 
+***
+October 30, 2016
+
+Worked on attacking. Added hit and strike methods to corresponding the  WorldCharacter class and its children. Added move, follow, and wander methods to the WorldEnemy class to allow for motion and player tracking. Set up the enemy gui and implemented the enemy gui class motion in the world. Added attacking to the player. Added Additional methods to the worldObject class such as isFacing() and tweaked the distance methods. 
+
+6 hours
+
+***
+October 31, 2016
+
+Added initialize to the game class. Fixed the Scoring class and set it to update when an enemies dies. Prevented enemy motion on death using isDead inside of the enemy move events.
+
+3 hours
 ***
