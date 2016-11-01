@@ -58,7 +58,7 @@ October 31, 2016
 
 Fixed some player animation bugs.  Setup the code to allow travel between worlds.  Fixed the bug where the player would not move in a new world.  Cleaned up some of the project and worked on project alpha documentation.
 
-4 hour
+3 hour
 
 ***
-Total: 22 hours
+Total: 21 hours
