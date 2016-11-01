@@ -3,6 +3,13 @@
 ##Summary:
 Our game is primarily a showcase in this Alpha release stage, but the basic gameplay elements exist at this point. We have two worlds created for the player to explore and a couple enemies for the player to battle.
 
+##Time Spent:
+Andrew: 16 hours
+
+Nathan:
+
+Stephen:
+
 ##Game Instructions
 
 Use arrow keys to move the player around the world. There are boundaries that prevent the player from moving into certain areas.
