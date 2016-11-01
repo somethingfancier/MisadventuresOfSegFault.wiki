@@ -6,6 +6,7 @@ Our game is primarily a showcase in this Alpha release stage, but the basic game
 ##Game Instructions
 
 Use arrow keys to move the player around the world. There are boundaries that prevent the player from moving into certain areas.
+
 Use the spacebar (when stationary) to deploy a sword and attack objects.
 
 ##Known Bugs:
