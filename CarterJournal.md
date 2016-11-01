@@ -14,14 +14,14 @@ October 21, 2016
 
 Met as a group, worked on game model and outline to prepare for the Proof of Concept stage. 
 
-1.5 hour
+1.5 hours
 
 ***       
 October 23, 2016
 
 Worked on implementing basic files and methods following the game model and flowchart.
 
-1.5 hour
+1.5 hours
 
 ***       
 October 26, 2016
@@ -49,7 +49,7 @@ October 30, 2016
 
 Designed and created second world map and implemented obstacle boundaries. Began working on score class.
 
-2 hour
+2 hours
 
 ***       
 October 31, 2016
