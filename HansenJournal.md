@@ -61,4 +61,11 @@ Fixed some player animation bugs.  Setup the code to allow travel between worlds
 3 hour
 
 ***
-Total: 21 hours
+November 1, 2016
+
+Implemented long range attack.  Also put in the graphics for it and animated it.  I made the fireballs disappear when they hit a boundary or enemy.  I also finished the go between worlds method.
+
+2.5 hour
+
+***
+Total: 23.5 hours
