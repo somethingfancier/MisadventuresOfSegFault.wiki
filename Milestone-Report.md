@@ -17,3 +17,5 @@ Enemies do not obey the restrictions imposed by boundaries. They can move right 
 ####Player:
 The player currently rebounds 6 pixels when encountering a boundary to prevent locking the player down when he connects with a boundary. This rebound can push the player object through boundaries and allow him to clip around the entire map.
 
+####World:
+Occasionally, the initial game state causes the arrow keys to "wiggle" the entire world scene and not move the player when the game is started. We have yet to determine this cause and have not been able to find a continually-working repro for this. 
