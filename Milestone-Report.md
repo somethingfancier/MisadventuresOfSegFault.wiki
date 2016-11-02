@@ -6,9 +6,9 @@ Our game is primarily a showcase in this Alpha release stage, but the basic game
 ##Time Spent:
 Andrew: 16 hours
 
-Nathan:
+Nathan: 25 hours
 
-Stephen:
+Stephen: 21 hours
 
 ##Game Instructions
 
