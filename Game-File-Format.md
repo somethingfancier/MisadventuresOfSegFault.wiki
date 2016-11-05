@@ -10,7 +10,6 @@ The format will be both comma-delimited and line-delimited. Each line will be fo
 * The current user score (0 for new game) and user's all-time high scores
 
 ####The next loaded objects will be the World class elements. 
-* The World items in the World vector will be loaded first
 * The WorldPlayer, the World ID he is loaded into, his position in that World, his Item collection, his Health, his remaining Lives, and his equipped Item
 
 Everything else in the game will then be loaded into its respective World.
