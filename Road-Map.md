@@ -1,4 +1,4 @@
-**Due by...**
+**COMPLETED**
 
 Project CoP (10/26): 
 
@@ -18,6 +18,8 @@ Project Alpha (10/31):
 * More Worlds (Andrew)
 * Graphics (Andrew/Stephen)
 * Player Animation (Andrew/Stephen)
+
+**REMAINING**
 
 Friday (11/4):
 
