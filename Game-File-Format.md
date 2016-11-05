@@ -25,7 +25,7 @@ Everything else in the game will then be loaded into its respective World.
     world_id
     current_score, high_score1, high_score2
     world1, world2, world3
-    player_world_id, playerx, playery
+    playerx, playery
     item1, item2, item3
     player_health_amount
     player_lives_amount
@@ -51,7 +51,7 @@ Everything else in the game will then be loaded into its respective World.
     3
     502, 129383, 541969
     1, 2, 3
-    2, 53, 78
+    53, 78
     sword, bow, axe
     75
     3
