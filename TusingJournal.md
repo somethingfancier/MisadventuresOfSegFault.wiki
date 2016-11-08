@@ -1,7 +1,7 @@
 # Nathan's Journal (Misadventures of SegFault)
 
 
-###Date | Tasks Accomplished | Time Spent (25 hours)  
+###Date | Tasks Accomplished | Time Spent (43 hours)  
 ***       
 October 13, 2016
 
@@ -64,3 +64,38 @@ Added initialize to the game class. Fixed the Scoring class and set it to update
 
 3 hours
 ***
+
+Nov 3, 2016
+
+Implemented enemy animations for moving and dying. Made them bounce up and down. Added enemy attacking so the player received damage and connected the damage of the player to the player's health meter. Set the fireballs to damage the player.
+
+2.5 hours
+***
+Nov 4,2016
+
+Began revamping bordering and started to implement the isBoardering method. 
+
+2 hours
+***
+Nov 5, 2016
+
+Worked on bordering and worked with Andrew on the save class. 
+
+8.5 hours
+***
+Nov 6, 2016
+
+Fixed bordering and implemented it in the GUI classes and altered the attacking method to use the bordering method. Fixed null pixmaps and fixed some pointer problems using the singleton and removed some static casts. Set up the health display. 
+
+3 hours
+***
+
+Nov 7, 2016
+
+Set up player death, activated the player lives display. 
+
+2 hours
+***
+
+
+
