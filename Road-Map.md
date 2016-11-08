@@ -19,8 +19,6 @@ Project Alpha (10/31):
 * Graphics (Andrew/Stephen)
 * Player Animation (Andrew/Stephen)
 
-**REMAINING**
-
 Friday (11/4):
 
 * Pause Menu (Stephen)
@@ -37,6 +35,8 @@ Project Beta (11/7):
 * Enemy Animation/Additional Character Animation (Stephen/Andrew)
 * NPCs (Stephen/Nathan)
 * Boss (?)
+
+**REMAINING**
 
 Friday (11/11):
 
