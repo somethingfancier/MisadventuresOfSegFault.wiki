@@ -34,7 +34,7 @@ Project Beta (11/7):
 * Save/Reload (Nathan)
 * Enemy Animation/Additional Character Animation (Stephen/Andrew)
 * NPCs (Stephen/Nathan)
-* Boss (?)
+* Boss (Stephen)
 
 **REMAINING**
 
