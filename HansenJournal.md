@@ -51,21 +51,49 @@ October 30, 2016
 
 Rewrote the title screen, added the instructions, and updated the graphics.  Rewrote the player movement to accommodate for animation. Implemented character graphics and animation (including sword swinging).  I put in the map background and created the boundaries on the world map.  I also wrote code that stopped the player from going past a boundary while being able to go through enemies.
 
-7 hour
+7 hours
 
 ***
 October 31, 2016
 
 Fixed some player animation bugs.  Setup the code to allow travel between worlds.  Fixed the bug where the player would not move in a new world.  Cleaned up some of the project and worked on project alpha documentation.
 
-3 hour
+3 hours
 
 ***
 November 1, 2016
 
 Implemented long range attack.  Also put in the graphics for it and animated it.  I made the fireballs disappear when they hit a boundary or enemy.  I also finished the go between worlds method.
 
-2.5 hour
+2.5 hours
 
 ***
-Total: 23.5 hours
+November 3, 2016
+
+Put a cool down on the fireballs. I created the item class and put some graphics for them in the world. I also made items disappear when you walk over them.
+
+2.5 hours
+
+***
+November 5, 2016
+
+I created the pause menu, and I put some of the worlds into the game.
+
+2 hours
+
+***
+November 6, 2016
+
+Added a cheat mode button, and edited a lot of the item functionality.
+
+2 hours
+
+***
+November 7, 2016
+
+
+
+6 hours
+
+***
+Total: 36 hours
