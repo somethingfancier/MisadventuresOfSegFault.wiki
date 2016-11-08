@@ -31,7 +31,7 @@ Friday (11/4):
 Project Beta (11/7):
 
 * More World Maps (Stephen/Andrew)
-* Save/Reload (Nathan)
+* Save/Reload (Andrew/Nathan)
 * Enemy Animation/Additional Character Animation (Stephen/Andrew)
 * NPCs (Stephen/Nathan)
 * Boss (Stephen)
