@@ -63,7 +63,7 @@ November 2, 2016
 
 Added additional worldmaps and boundaries
 
-4 hours
+5 hours
 ***
 
 November 5, 2016
@@ -75,10 +75,10 @@ Began implementing save/load functionality and updated some specific game issues
 
 November 7, 2016
 
-Fleshed out more save/load implementation, added additional world map.
+Fleshed out more save/load implementation, added additional world map, created basic story.
 
-3 hour
+6 hour
 ***
 
 
-Total Time: 30 hours
+Total Time: 34 hours
