@@ -57,6 +57,28 @@ October 31, 2016
 Added score display to game and began implementing high score class. 
 
 1 hour
+
+***
+November 2, 2016
+
+Added additional worldmaps and boundaries
+
+4 hours
 ***
 
-Total Time: 16 hours
+November 5, 2016
+
+Began implementing save/load functionality and updated some specific game issues (boundary glitches, player features, world map errors, GUI design). 
+
+7 hour
+***
+
+November 7, 2016
+
+Fleshed out more save/load implementation, added additional world map.
+
+3 hour
+***
+
+
+Total Time: 30 hours
