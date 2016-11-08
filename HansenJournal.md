@@ -91,7 +91,7 @@ Added a cheat mode button, and edited a lot of the item functionality.
 ***
 November 7, 2016
 
-
+Created the Boss class, map, and animations. Finished up with the items and fixed a lot of things for the Beta release.  
 
 6 hours
 
