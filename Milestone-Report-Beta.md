@@ -14,15 +14,23 @@ Enemy deaths do not remove their obstacle boundaries.
 Some enemies still do not unlock map components.
 
 ####Player:
-No known bugs
+Player lives sometimes do not properly decrement
 
 ####World:
 Some boundaries do not behave properly.
 
 Some worldmaps do not display properly.
 
+Not all world map features properly respond to enemy deaths.
+
 ####NPCs
 Advice does not show in message box.
 
 ####Items
 Some items still do not properly affect the player.
+
+####Scores
+High score does not update display, but does properly load.
+
+Game score does not properly load from text file, though save/load works correctly.
+
