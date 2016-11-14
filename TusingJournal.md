@@ -97,5 +97,25 @@ Set up player death, activated the player lives display.
 2 hours
 ***
 
+Nov 11, 2016
+
+Debugged borders and the save method. 
+
+1 hour
+***
+Nov 12, 2016
+
+Fixed the cheat mode features, worked with borders, finished fixing enemies to travel around borders. 
+
+4.25 hours
+***
+Nov 13, 2016
+
+Fixed and tested cheat mode. 
+
+0.25 hours
+***
+
+
 
 
