@@ -1,70 +1,46 @@
 ##Game File Format
 
-The Game File format for saving/loading games will have a "trickle-down" saving/loading pattern – meaning that the biggest Object (in our case, the Universe) will be loaded first, then the loaded objects will decrease in size/increase in inheritance.
+The Game File Format to save and load our Game will start with loading the player into the game universe, and then loading all characters and lastly all items into the game.
 
-The format will be both comma-delimited and line-delimited. Each line will be for a specific class, and the following properties of that class will be comma-delimited. Double-lines mean the next information is for the next world.
+The file format is comma-delimited.
 
-####The first loaded object will be the Universe instance.
-* A universe object
-* The World item in the world vector that the player was last in (if starting a new instance, the world item will be the initial world area)
-* The current user score (0 for new game) and user's all-time high scores
+####PLAYER
+The first loaded object will be the Player. The Player has the following save format:
 
-####The next loaded objects will be the World class elements. 
-* The WorldPlayer, the World ID he is loaded into, his position in that World, his Item collection, his Health, his remaining Lives, and his equipped Item
+`playerX,playerY,playerHealth,playerStrength,playerDefense,playerOrientation,playerDead,playerLives,playerWorld,playerBook,playerKey,playerKey2,playerKey3`
+* playerX - The player's X coordinate
+* playerY - The player's Y coordinate
+* playerHealth - The player's health amount
+* playerStrength - The player's attack strength
+* playerDefense - The player's resistance to attacks
+* playerOrientation - The direction the player is facing
+* playerDead - Whether or not the player is dead
+* playerWorld - The world the player will be loaded in to
+* playerBook - Whether or not the player has collected the spellbook
+* playerKey - Whether or not the player has collected the first key
+* playerKey2 - Whether or not the player has collected the second key
+* playerKey3 - Whether or not the player has collected the third key
 
-Everything else in the game will then be loaded into its respective World.
+####CHARACTERS
+The next loaded objects will be the world characters (Enemies and NPCs). Both classes share the same values, so the file format saves and loads them regardless of the character type.
+`characterX,characterY,characterHealth,characterStrength,characterDefense,characterOrientation,characterDead`
+* characterX - The character's X coordinate
+* characterY - The character's Y coordinate
+* characterHealth - The character's health amount
+* characterStrength - The character's attack strength
+* characterDefense - The character's resistance to attacks
+* characterOrientation - The direction the character is facing
+* characterDead - Whether or not the character is dead
 
-* The NPCs in the game and their positions (World IDs and positions in those Worlds), whether they have been talked to, and whether the player has already collected their items
-* The list of items in the game and their state (collected or not)
-* The list of enemies in the game, their positions, and their states (dead or alive, and health if alive)
-* The list of obstacles in the game, their positions, their properties, and their health.
+####ITEMS
+The final loaded items will be the world items. These items have only three values - their X and Y positions and whether they have been collected.
+`itemX,itemY,itemCollected`
+* itemX - The item's X coordinate
+* itemY - The item's Y coordinate
+* itemCollected - Whether the item has been collected
 
 ##Format
-    universe_name
-    player_in_world_id
-    current_score, high_score1, high_score2
-    playerx, playery
-    item1, item2, item3
-    player_health_amount
-    player_lives_amount
-    player_equipped_item
-
-    world1_NPC1, talked_to, item_collected, NPC2, talked_to, item_collected
-    world1_item1, item_collected, item2, item_collected, item3, item_collected
-    world1_enemy1, enemyx, enemyy, dead_or_alive, health
-    world1_obstacle1, obstaclex, obstacley, obstacle_property, obstacle_health, world1_obstacle2, obstaclex, obstacley, obstacle_property, obstacle_health
-
-    world2_NPC1, talked_to, item_collected, NPC2, talked_to, item_collected
-    world2_item1, item_collected, item2, item_collected, item3, item_collected
-    world2_enemy1, enemyx, enemyy, dead_or_alive, health
-    world2_obstacle1, obstaclex, obstacley, obstacle_property, obstacle_health, world2_obstacle2, obstaclex, obstacley, obstacle_property, obstacle_health
-
-    world3_NPC1, talked_to, item_collected, NPC2, talked_to, item_collected
-    world3_item1, item_collected, item2, item_collected, item3, item_collected
-    world3_enemy1, enemyx, enemyy, dead_or_alive, health
-    world3_obstacle1, obstaclex, obstacley, obstacle_property, obstacle_health, world3_obstacle2, obstaclex, obstacley, obstacle_property, obstacle_health
+`playerX,playerY,playerHealth,playerStrength,playerDefense, playerOrientation,playerDead,playerLives,playerWorld,playerBook, playerKey,playerKey2,playerKey3,enemyX,enemyY,enemyHealth,enemyStrength, enemyDefense,enemyOrientation,enemyDead,npcX,npcY,npcHealth,npcStrength,npcDefense,npcOrientation,npcDead,itemX,itemY,itemEquipped`
 
 ##Example
-    starwarsrealm
-    3
-    502, 129383, 541969
-    53, 78
-    sword, bow, axe
-    75
-    3
-    begginners_guide_to_c++
-
-    john, false, false, joe, true, false
-    spear, false, gloves, true, fragment, true
-    bug, 43, 52, true, 1
-    wall, 48, 49, burning, 105, puddle, 92, 91, dry, 0
-
-    spock, false, true, joey, true, false
-    potion, false, lovenote, true, chapele_exemption, true
-    boje, 43, 52, true, 1
-    grass, 48, 49, poison, 105, puddle, 92, 91, icy, 0
-
-    jordan, false, false, stephen, true, false
-    hair, false, beard, true, glasses, true
-    program, 43, 52, true, 1
-    sleeplessness, 48, 49, health_draining, 105, puddle, 92, 91, wet, 0
+`702,111,100,25,100,3,0,3,5,1,0,0,0,1020,180,10,1,0,0,0,495,347,-22,1,0,3,1,1020,230,0`
