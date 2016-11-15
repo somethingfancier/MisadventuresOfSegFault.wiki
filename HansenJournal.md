@@ -96,4 +96,32 @@ Created the Boss class, map, and animations. I added more items and finished the
 6 hours
 
 ***
-Total: 36 hours
+November 8, 2016
+
+Fixed the NPC dialogue.  Also fixed the QMessage Boxes for the NPCs. 
+
+2 hours
+
+***
+November 12, 2016
+
+Fixed the keys so they open the entrance to the cave.  Edited the boss movement some.
+
+1 hours
+
+***
+November 13, 2016
+
+Implemented worlds 9, 11, 12, 13, and 14.  Changed some of the graphics for these worlds, and then I added them to the game.  I put in all the enemies and items on these maps. I also created some more NPCs. 
+
+7 hours
+
+***
+November 14, 2016
+
+Finished up the obstacles for the new worlds, fixed a few bugs with the boss, and then helped create the documentation for release.
+
+4 hours
+
+***
+Total: 50 hours
