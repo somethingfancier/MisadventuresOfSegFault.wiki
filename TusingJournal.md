@@ -1,7 +1,7 @@
 # Nathan's Journal (Misadventures of SegFault)
 
 
-###Date | Tasks Accomplished | Time Spent (48.5 hours)  
+###Date | Tasks Accomplished | Time Spent (50 hours)  
 ***       
 October 13, 2016
 
@@ -114,6 +114,12 @@ Nov 13, 2016
 Fixed and tested cheat mode. 
 
 0.25 hours
+***
+Nov 14, 2016
+
+Finished Documentation and worked on windows build.
+
+1.5 hours
 ***
 
 
