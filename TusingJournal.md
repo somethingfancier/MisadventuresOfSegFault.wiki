@@ -1,7 +1,7 @@
 # Nathan's Journal (Misadventures of SegFault)
 
 
-###Date | Tasks Accomplished | Time Spent (43 hours)  
+###Date | Tasks Accomplished | Time Spent (48.5 hours)  
 ***       
 October 13, 2016
 
