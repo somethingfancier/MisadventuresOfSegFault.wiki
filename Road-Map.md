@@ -36,6 +36,7 @@ Project Beta (11/7):
 * NPCs (Stephen/Nathan)
 * Boss (Stephen)
 * Puzzle/Unlockable Area (Andrew/Nathan/Stephen)
+* Intro Story & Outro
 
 Project Release (11/14):
 
