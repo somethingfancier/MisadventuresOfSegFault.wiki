@@ -15,16 +15,16 @@ Project Alpha (10/31):
 * Moving Enemies (Nathan)
 * Scoring (Nathan/Andrew)
 * Instruction Screen (Stephen)
-* More Worlds (Andrew)
+* More Worlds (Andrew/Stephen)
 * Graphics (Andrew/Stephen)
 * Player Animation (Andrew/Stephen)
 
 Friday (11/4):
 
 * Pause Menu (Stephen)
-* Player Lives, Health Functionality/Display
+* Player Lives, Health Functionality/Display (Andrew/Stephen/Nathan)
 * Highscore (Stephen/Andrew)
-* Long-Range Attacking (Stephen)
+* Long-Range Attacking (Stephen/Nathan)
 * Player-Usable Items (Nathan/Andrew)
 * Cheat Mode (Nathan)
 
@@ -35,8 +35,8 @@ Project Beta (11/7):
 * Enemy Animation/Additional Character Animation (Stephen/Andrew)
 * NPCs (Stephen/Nathan)
 * Boss (Stephen)
-* Puzzle/Unlockable Area (Andrew/Nathan/Stephen)
-* Intro Story & Outro
+* Puzzle/Unlockable Areas (Andrew/Nathan/Stephen)
+* Intro Story & Outro (Andrew)
 
 Project Release (11/14):
 
