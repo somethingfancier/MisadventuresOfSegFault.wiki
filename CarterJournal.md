@@ -70,15 +70,40 @@ November 5, 2016
 
 Began implementing save/load functionality and updated some specific game issues (boundary glitches, player features, world map errors, GUI design). 
 
-7 hour
+7 hours
 ***
 
 November 7, 2016
 
 Fleshed out more save/load implementation, added additional world map, created basic story.
 
-6 hour
+6 hours
+
+***
+November 11, 2016
+
+Worked on several additional world maps; fixed several bugs in code; edited Highscore functionality
+
+1 hour
+***
+November 12, 2016
+
+Created more world maps. Fixed errors in score saving and loading. Worked on finalizing the save/load method and updated fixed several other errors in code. Updated world objects (enemies, items, NPCs, etc.).
+
+5 hours
+***
+November 13, 2016
+
+Created additional world maps, and finalized all world maps and worked on implementing them into the game. Tweaked a few errors. Finalized adding all game objects (enemies, items, NPCs) into the game and plugging them all into our save/load method.
+
+7 hours
+***
+November 14, 2016
+
+Fleshed out storyline; fixed bugs with end game scenario. Worked on documentation and final reports for project.
+
+3 hours
 ***
 
 
-Total Time: 34 hours
+Total Time: 50 hours
