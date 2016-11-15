@@ -1,7 +1,7 @@
 # Andrew's Journal (Misadventures of SegFault)
 
 
-###Date | Tasks Accomplished | Time Spent (34 hours)  
+###Date | Tasks Accomplished | Time Spent (50 hours)  
 ***       
 October 13, 2016
 
