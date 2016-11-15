@@ -36,11 +36,11 @@ Project Beta (11/7):
 * NPCs (Stephen/Nathan)
 * Boss (Stephen)
 
-**REMAINING**
-
-Friday (11/11):
+Project Release (11/14):
 
 * Fix Bugs
+* Test
+* Release
 
 
 
