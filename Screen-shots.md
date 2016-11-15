@@ -1,17 +1,17 @@
-![](http://imgur.com/V8fd1oV)
+![](http://i.imgur.com/V8fd1oV.png)
 
-![](http://imgur.com/6QVXVLk)
+![](http://i.imgur.com/6QVXVLk.png)
 
-![](http://imgur.com/qrDBdnj)
+![](http://i.imgur.com/qrDBdnj.png)
 
-![](http://imgur.com/QDzytUV)
+![](http://i.imgur.com/QDzytUV.png)
 
-![](http://imgur.com/ILikN2l)
+![](http://i.imgur.com/ILikN2l.png)
 
-![](http://imgur.com/hApk7Ci)
+![](http://i.imgur.com/hApk7Ci.png)
 
-![](http://imgur.com/s6AWiD8)
+![](http://i.imgur.com/s6AWiD8.png)
 
-![](http://imgur.com/zYG9wIF)
+![](http://i.imgur.com/zYG9wIF.png)
 
-![](http://imgur.com/iONcakg)
+![](http://i.imgur.com/iONcakg.png)
