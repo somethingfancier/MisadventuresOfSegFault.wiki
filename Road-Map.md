@@ -35,6 +35,7 @@ Project Beta (11/7):
 * Enemy Animation/Additional Character Animation (Stephen/Andrew)
 * NPCs (Stephen/Nathan)
 * Boss (Stephen)
+* Puzzle/Unlockable Area (Andrew/Nathan/Stephen)
 
 Project Release (11/14):
 
