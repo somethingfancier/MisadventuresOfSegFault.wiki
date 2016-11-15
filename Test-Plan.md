@@ -1,5 +1,3 @@
-Before starting any of the test scripts, be sure to save the MSFGame executable file into a file folder. This will allow you to access the Save files and alter the state of them for the later test scripts.
-
 ##Test Script 1
 1. Start game and click "Misadventures of SegFault" on the main menu. 
     * The intro narrative should appear
